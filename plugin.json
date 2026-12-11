@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "alize",
+  "displayName": "Alizé",
+  "version": "1.0.0",
+  "description": "Search, read and cite official legislation, case law and regulatory texts from the European Union, Luxembourg, Belgium, Spain and France.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "How does Article 5.73 of the Belgian Civil Code define good faith in the performance of a contract?",
+    "Under the ePrivacy Directive 2002/58/EC, when may cookies be stored on a user's device?",
+    "What is the ordinary deadline to appeal a civil judgment in Luxembourg?"
+  ],
+  "author": {
+    "name": "Alizé",
+    "url": "https://alize.eu"
+  },
+  "homepage": "https://alize.eu",
+  "repository": "https://github.com/alize-eu/alize-antigravity-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "legal",
+    "law",
+    "legal-research",
+    "legislation",
+    "case-law",
+    "regulation",
+    "compliance",
+    "european-union",
+    "luxembourg",
+    "belgium",
+    "spain",
+    "france"
+  ]
+}

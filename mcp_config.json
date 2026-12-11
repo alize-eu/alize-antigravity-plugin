@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "research": {
+      "serverUrl": "https://api.alize.lu/mcp",
+      "disabledTools": ["alize_ask"]
+    }
+  }
+}
