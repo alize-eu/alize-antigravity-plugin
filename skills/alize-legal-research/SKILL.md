@@ -21,9 +21,7 @@ obtain one is the catalog:
 
 1. `list_jurisdictions`: the jurisdictions covered and, for each, the kinds of
    document it holds (legislation, case law, regulators, parliamentary files).
-2. `list_families` gives the kinds of document for a single jurisdiction. Skip
-   it when step 1 already listed them.
-3. `list_types`: the searchable document types in one jurisdiction and kind,
+2. `list_types`: the searchable document types in one jurisdiction and kind,
    each with a description and the language its texts are written in.
 
 Pick the type whose description matches what the user needs. Consolidated

@@ -45,7 +45,6 @@ All tools are read-only.
 | Tool | What it does |
 |---|---|
 | `list_jurisdictions` | The jurisdictions Alizé covers, with the kinds of document each holds |
-| `list_families` | The kinds of document in one jurisdiction: legislation, case law, regulators, parliamentary files |
 | `list_types` | The searchable document types in one family, with a description and language for each |
 | `alize_search` | Keyword and semantic search with reranking inside one document type, 5 results per page |
 | `alize_flat_search` | A collection listed by subject or by date, metadata only, 25 results per page |
