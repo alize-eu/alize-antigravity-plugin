@@ -6,9 +6,9 @@
   "description": "Search, read and cite official legislation, case law and regulatory texts from the European Union, Luxembourg, Belgium, Spain and France.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "How does Article 5.73 of the Belgian Civil Code define good faith in the performance of a contract?",
-    "Under the ePrivacy Directive 2002/58/EC, when may cookies be stored on a user's device?",
-    "What is the ordinary deadline to appeal a civil judgment in Luxembourg?"
+    "Use Alizé to check how Article 5.73 of the Belgian Civil Code defines good faith in the performance of a contract.",
+    "Use Alizé to find when the ePrivacy Directive 2002/58/EC allows cookies to be stored on a user's device.",
+    "Use Alizé to find the ordinary deadline to appeal a civil judgment in Luxembourg."
   ],
   "author": {
     "name": "Alizé",
@@ -16,7 +16,7 @@
   },
   "homepage": "https://alize.eu",
   "repository": "https://github.com/alize-eu/alize-antigravity-plugin",
-  "license": "Proprietary",
+  "license": "Apache-2.0",
   "keywords": [
     "legal",
     "law",

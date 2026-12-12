@@ -85,6 +85,12 @@ the articles that grant each right.
 
 Privacy policy: [alize.eu/lu/en/privacy-policy](https://alize.eu/lu/en/privacy-policy/)
 
+## License
+
+The files in this repository are licensed under the [Apache License 2.0](LICENSE).
+The license covers these files only, not the Alizé service, its API or its legal
+database, and grants no right to use the Alizé name or logo as trademarks.
+
 ## Support
 
 [info@alize.eu](mailto:info@alize.eu)

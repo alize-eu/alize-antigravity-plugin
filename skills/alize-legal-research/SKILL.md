@@ -5,7 +5,10 @@ description: >-
   law, regulatory publications and parliamentary documents. Use whenever the
   user asks a legal question, asks what a statute, article, judgment, circular
   or directive says, or needs a legal answer backed by sources, in particular
-  for the European Union, Luxembourg, Belgium, Spain and France.
+  for the European Union, Luxembourg, Belgium, Spain and France. Don't use it
+  for jurisdictions Alizé does not cover (list_jurisdictions names those it
+  does), for the user's own private or internal documents, or for questions
+  that are not legal.
 ---
 
 # Legal research with Alizé
